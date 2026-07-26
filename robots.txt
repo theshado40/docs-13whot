@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-1cqtte.phoenixcartographer.com/sitemap.xml
